@@ -1,0 +1,163 @@
+/* style.css */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f3fa; /* fallback for body */
+  color: #4b3f72; /* dark lavender text */
+  line-height: 1.6;
+}
+
+/* Section Headings */
+h2 {
+  color: #6b5b95;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #d6c1f5;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+/* Sections Backgrounds */
+#about {
+  background: linear-gradient(135deg, #f0e6fa, #e5d7f9);
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  text-align: center;
+}
+
+#personal-data {
+  background: linear-gradient(135deg, #e6d9f9, #f3e8fc);
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+#experience {
+  background: linear-gradient(135deg, #f3e8fc, #e9dbf9);
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+#education {
+  background: linear-gradient(135deg, #e9dbf9, #f0e6fa);
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+#skills {
+  background: linear-gradient(135deg, #f0e6fa, #e6d9f9);
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+/* Profile Image */
+#about img {
+  border: 4px solid #d6c1f5;
+  transition: transform 0.3s ease;
+  box-shadow: 0 6px 15px rgba(107,91,149,0.15);
+  border-radius: 50%;
+}
+
+#about img:hover {
+  transform: scale(1.05);
+}
+
+/* Lead text */
+#about .lead {
+  font-size: 1.2rem;
+  color: #6b5b95;
+  margin-top: 0.5rem;
+}
+
+/* Contact Info */
+.contact-info a {
+  color: #6b5b95;
+  font-weight: 500;
+}
+
+.contact-info a:hover {
+  color: #d6c1f5;
+  text-decoration: underline;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(107,91,149,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(107,91,149,0.2);
+}
+
+/* Card Titles */
+.card h5 {
+  color: #6b5b95;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Personal Data List */
+#personal-data .list-group-item {
+  font-size: 1rem;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  background: #ffffff;
+  box-shadow: 0 6px 12px rgba(107,91,149,0.08);
+}
+
+.skill-bar {
+      background: #e9ddff;
+      border-radius: 30px;
+      height: 12px;
+      
+
+    }
+
+    .skill-level {
+      background: #a57bff;
+      height: 12px;
+      border-radius: 30px;
+      
+    }
+
+    .skill-item i {
+      color: #a57bff;
+      margin-right: 10px;
+      
+    }
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(90deg, #d6c1f5, #6b5b95);
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #6b5b95, #d6c1f5);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  #skills .col-sm-6 {
+    margin-bottom: 1rem;
+  }
+}
